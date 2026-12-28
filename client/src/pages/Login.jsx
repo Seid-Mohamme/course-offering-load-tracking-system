@@ -26,7 +26,7 @@ export default function Login({ done, back }) {
   return (
     <main className="login">
       <section className="hero">
-        <div className="uni"><img src="/ddu-logo.png" alt="Dire Dawa University logo" /><div><b>Dire Dawa University</b><span><b>Institute of Technology</b></span><span><br/><b>School Of Computing COALTS</b></span></div></div>
+        <div className="uni"><img src="/ddu-logo.png" alt="Dire Dawa University logo" /><div><b>Dire Dawa University</b><span><b>Institute of Technology</b></span><span><b>School Of Computing COALTS</b></span></div></div>
         <h2>Academic load Track, Offering,<em> in transparent</em> and Fair Manner.</h2>
         <p>Offer courses, assign instructors fairly, calculate load and prepare overload, extension and summer agreements, all in one system.</p>
         <ul>{FEATURES.map(([icon, text]) => <li key={text}><i><Icon name={icon} /></i>{text}</li>)}</ul>
