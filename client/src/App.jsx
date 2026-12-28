@@ -120,7 +120,7 @@ export default function App() {
             </div>
           )}
           <div className="tools no-print">
-            <span className="who" title={me.username}>{me.role === 'committee' ? 'Course offering committee' : me.role === 'admin' ? <>{me.full_name ?? me.username} · system administrator</> : <>{me.staff?.name ?? me.username} · {me.role.replace('_', ' ')}{me.dept_code && ` (${me.dept_code})`}</>}</span>
+            <span className="who" title={me.username}>{me.role === 'committee' ? 'Course offering committee' : me.role === 'admin' ? <>{me.full_name ?? me.username} · System Admin</> : <>{me.staff?.name ?? me.username} · {me.role.replace('_', ' ')}{me.dept_code && ` (${me.dept_code})`}</>}</span>
             <a className="ghost-link" href="#home">Go To Public Dashboard</a>
             <button className="ghost" onClick={() => setModal('password')}>Change Password</button>
             <button className="ghost" onClick={() => { token.set(null); location.hash = ''; location.reload(); }}>Sign out</button>

@@ -1,6 +1,6 @@
 import { useData, Status, Table } from '../components/ui.jsx';
 
-const ROLE = { admin: 'System administrators', committee: 'Offering committee', department_head: 'Department heads', school_dean: 'School dean', finance: 'Finance', registrar: 'Registrar', deputy_director: 'Deputy Scientific Director', director: 'Scientific Director', instructor: 'Instructors' };
+const ROLE = { admin: 'System administrators', committee: 'Offering committee', department_head: 'Dept head', school_dean: 'School dean', finance: 'Finance', registrar: 'Registrar', deputy_director: 'Deputy Scient. Director', director: 'Scientific Director', instructor: 'Instructors' };
 
 export default function AdminHome() {
   const { data, error } = useData('/admin/overview');
