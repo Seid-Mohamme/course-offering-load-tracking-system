@@ -1,0 +1,26 @@
+{
+  "name": "coalts",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "node scripts/init-env.mjs && concurrently -k -n api,web \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm start -w server",
+    "test": "npm test -w server",
+    "db:setup": "npm run db:setup -w server",
+    "db:check": "npm run db:check -w server",
+    "db:export-schema": "npm run db:export-schema -w server",
+    "db:demo-history": "npm run db:demo-history -w server --",
+    "db:demo-users": "npm run db:demo-users -w server --",
+    "db:up": "docker compose up -d",
+    "db:reset": "docker compose down -v && docker compose up -d"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
